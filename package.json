@@ -1,0 +1,26 @@
+{
+  "name": "browser-automation-tutorial",
+  "version": "1.0.0",
+  "description": "AI 驱动的浏览器自动化教程 - agent-browser、Playwright 和 browser-automation skill 示例",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "scrape": "bash examples/agent-browser/capture-workflow.sh",
+    "form": "bash examples/agent-browser/form-automation.sh"
+  },
+  "keywords": [
+    "browser-automation",
+    "playwright",
+    "agent-browser",
+    "web-scraping",
+    "e2e-testing"
+  ],
+  "author": "jacky",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "typescript": "^5.0.0"
+  }
+}

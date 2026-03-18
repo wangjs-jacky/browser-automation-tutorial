@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+playwright/.cache/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Output
+output/
+screenshots/
+*.png
+*.json
+!package.json
+!playwright.config.json
+
+# Auth state (sensitive)
+auth-state.json
+github-auth.json
